@@ -1,7 +1,8 @@
 # Synaptic vesicles automated detection
 
-### The present algorithm detects and localizes presynaptic vesicles in electron micrographs.
+The present algorithm detects and localizes presynaptic vesicles in electron micrographs.
 
+**Maintenance & Security Note:** The `main` branch contains the original research codebase. Updated dependencies addressing security advisories have been pushed to the `fix/vulnerabilities` branch and are currently awaiting validation before merging.
 
 ## Prerequisites 
 
